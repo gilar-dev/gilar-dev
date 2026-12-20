@@ -93,4 +93,4 @@ A selected project from this GitHub profile.<br/>
   <img src="https://www.gitskins.com/api/section/heatmap?username=gilar-dev&theme=github-dark" alt="gilar-dev contribution activity" />
 </p>
 
-<p align="center"><sub>GilarCosmic · <a href="https://www.gitskins.com/readme-generator?template=community-minimal-8niv">minimal</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>GilarCosmic</sub></p>
