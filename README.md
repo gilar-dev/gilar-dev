@@ -50,6 +50,6 @@
   <img src="https://www.gitskins.com/api/section/metro-log?username=gilar-dev&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/gilar-dev">GitHub</a> · <a href="https://technoinc.world">Website</a>
+<a href="https://github.com/gilar-dev">GitHub</a> · <a href="https://technoinc.world" target="_blank">Website</a>
 
 <sub>Commit Metro · every line is a language, every stop a project</sub>
