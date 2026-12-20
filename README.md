@@ -1,96 +1,28 @@
-## Profile
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gilar-dev"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=gilar-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=gilar-dev&mode=dark&v=2026-11-11" width="100%" alt="GilarCosmic's repositories as a metro map, one line per language" />
+</picture></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=gilar-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157273849%3Fu%3D434c49fee44921c87a757c3124aa04d9a2abfca5%26v%3D4" alt="gilar-dev hero visual" />
-</p>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-**GilarCosmic** · Interest on full-stack engineer
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=gilar-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=gilar-dev&mode=dark&v=2026-11-11" width="100%" alt="About GilarCosmic: Open-source maintainer" />
+</picture>
 
-## About
+<a href="https://github.com/gilar-dev/technoinc-app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=0&r=technoinc-app&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=0&r=technoinc-app&mode=dark&v=2026-11-11" width="49%" alt="technoinc-app: A custom encyclopedia for documenting the history of personal Minecraft survival world" /></picture></a> <a href="https://github.com/gilar-dev/technoinc-db"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=1&r=technoinc-db&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=1&r=technoinc-db&mode=dark&v=2026-11-11" width="49%" alt="technoinc-db: " /></picture></a>
+<a href="https://github.com/gilar-dev/onigirilin"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=2&r=onigirilin&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=2&r=onigirilin&mode=dark&v=2026-11-11" width="49%" alt="onigirilin: A business commercial web platform built with Laravel" /></picture></a> <a href="https://github.com/gilar-dev/technoinc-world"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=3&r=technoinc-world&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=gilar-dev&i=3&r=technoinc-world&mode=dark&v=2026-11-11" width="49%" alt="technoinc-world: " /></picture></a>
 
-Building useful things and learning in public.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=gilar-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=gilar-dev&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, PHP, JavaScript, Blade, CSS, HTML" />
+</picture>
 
-- 🌐 [Website](https://technoinc.world)
-- 👥 **1** followers · **1** following
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=gilar-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=gilar-dev&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## Stack
+<a href="https://github.com/gilar-dev">GitHub</a> · <a href="https://technoinc.world">Website</a>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-2B4EDA?style=for-the-badge&logo=css&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-## Signals
-
-<table>
-<tr><td align="center"><b>9</b><br/><sub>repos</sub></td><td align="center"><b>3</b><br/><sub>stars</sub></td><td align="center"><b>110</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Projects
-
-<details>
-<summary><b>technoinc-app</b> · TypeScript</summary>
-
-A custom encyclopedia for documenting the history of personal Minecraft survival world<br/>
-⭐ 1 · 🍴 0
-
-[View repository](https://github.com/gilar-dev/technoinc-app)
-</details>
-
-<details>
-<summary><b>technoinc-db</b> · Python</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 1 · 🍴 0
-
-[View repository](https://github.com/gilar-dev/technoinc-db)
-</details>
-
-<details>
-<summary><b>onigirilin</b> · PHP</summary>
-
-A business commercial web platform built with Laravel<br/>
-⭐ 1 · 🍴 0
-
-[View repository](https://github.com/gilar-dev/onigirilin)
-</details>
-
-<details>
-<summary><b>technoinc-world</b> · TypeScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/gilar-dev/technoinc-world)
-</details>
-
-<details>
-<summary><b>Web1main</b> · JavaScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/gilar-dev/Web1main)
-</details>
-
-<details>
-<summary><b>bms-official</b> · CSS</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/gilar-dev/bms-official)
-</details>
-
-## Highlights
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=gilar-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157273849%3Fu%3D434c49fee44921c87a757c3124aa04d9a2abfca5%26v%3D4" alt="gilar-dev highlights visual" />
-</p>
-
-<p><b>GilarCosmic</b> is shipping 9 public projects with 3 stars of proof.</p>
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=gilar-dev&theme=github-dark" alt="gilar-dev contribution activity" />
-</p>
-
-<p align="center"><sub>GilarCosmic</sub></p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gilar-dev">GitSkins</a></sub>
